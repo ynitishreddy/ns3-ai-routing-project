@@ -1,0 +1,29 @@
+# =========================
+# NS-3 + Python Project Ignore
+# =========================
+
+# Build files (VERY IMPORTANT)
+build/
+cmake-cache/
+*.o
+*.out
+
+# Logs & simulation outputs
+*.log
+*.pcap
+*.tr
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment (VERY IMPORTANT)
+ai-env/
+
+# VS Code / IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
